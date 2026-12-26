@@ -1,0 +1,13 @@
+Coloca aquí las fotografías de la página.
+
+Para la foto de historia, usa:
+- nuestra-historia.jpg
+
+Las fotos de los álbumes de Aventuras van en la subcarpeta aventuras/.
+Consulta aventuras/LEEME.txt para ver los nombres de ejemplo. Para añadir
+imágenes nuevas, actualiza también la lista aventuras en config.js.
+
+Las fotos relacionadas con la línea de tiempo van en linea-tiempo/.
+Consulta linea-tiempo/LEEME.txt y añade su ruta en lineaDeTiempo de config.js.
+
+Si usas PNG, cambia la extensión en la ruta correspondiente de config.js.

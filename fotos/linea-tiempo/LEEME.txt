@@ -1,0 +1,11 @@
+FOTOS DE LA LÍNEA DE TIEMPO
+===========================
+
+Guarda aquí una foto por cada evento y añade su ruta en la propiedad "foto"
+del evento correspondiente en lineaDeTiempo, dentro de config.js.
+
+Los eventos de ejemplo usan estos nombres:
+- inicio.jpg
+- aventura.jpg
+
+Puedes usar otros nombres. Si usas PNG, cambia la extensión en config.js.

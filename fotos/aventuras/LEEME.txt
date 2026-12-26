@@ -1,0 +1,15 @@
+FOTOS DE AVENTURAS
+==================
+
+Guarda aquí las fotos de cada álbum y escribe sus títulos y descripciones
+en la lista "aventuras" de config.js.
+
+Los álbumes de ejemplo usan estos nombres:
+- paseo-01.jpg
+- paseo-02.jpg
+- escapada-01.jpg
+- escapada-02.jpg
+
+Puedes añadir más imágenes con cualquier nombre. Indica la ruta, el título
+y la descripción de cada foto en config.js. Si usas PNG, cambia también la
+extensión en esa ruta.

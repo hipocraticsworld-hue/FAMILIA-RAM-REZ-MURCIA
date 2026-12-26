@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ee">
+  <meta name="description" content="Un pequeño universo de recuerdos, planes y sueños compartidos.">
+  <title>FAMILIA RAMÍREZ MURCIA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="tiny-star">✳</span> HECHO DE A DOS, CON MUCHO AMOR <span class="tiny-star">✳</span></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand-mark">♡</span><span id="brand-name">Familia Ramírez Murcia</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="main-nav" aria-label="Navegación principal">
+      <a href="#aventuras">Aventuras</a>
+      <a href="#planes">Planes</a>
+      <a href="#cartas">Cartas</a>
+      <a href="#actividades">Actividades Pendientes</a>
+      <a href="#linea-tiempo">Una línea de tiempo</a>
+      <a href="#musica">Música</a>
+      <a href="#historia">Nuestra historia</a>
+    </nav>
+    <a class="header-cta" href="#mensaje">Un mensajito <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="line"></span> NUESTRO RINCÓN EN INTERNET</p>
+        <h1><span id="hero-title-top">FAMILIA</span><br><em id="hero-title-bottom">RAMÍREZ MURCIA</em></h1>
+        <p class="hero-text" id="hero-subtitle">Dos personas, mil historias y muchos sueños por cumplir.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#aventuras">Ver nuestras aventuras <span>↓</span></a>
+          <a class="text-link" href="#historia">Conócenos <span>↗</span></a>
+        </div>
+        <p class="hand-note"><span id="hero-note">qué bonito coincidir contigo</span> <span>♡</span></p>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de un corazón">
+        <div class="sun-ring"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-heart">♡</div>
+        <span class="art-spark spark-a">✳</span><span class="art-spark spark-b">✦</span><span class="art-spark spark-c">·</span>
+        <span class="art-caption">siempre<br>en equipo</span>
+      </div>
+    </section>
+
+    <section class="intro-band">
+      <div class="section-wrap intro-inner">
+        <p class="eyebrow">UNA HISTORIA QUE SIGUE</p>
+        <p class="intro-quote" id="main-quote">“No se trata de tenerlo todo planeado, sino de tener con quién imaginarlo.”</p>
+      </div>
+    </section>
+
+    <section class="section-wrap story-section" id="historia">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAPÍTULO 01</p><h2>Nuestra <em>historia</em></h2></div>
+        <p class="section-aside">El comienzo de este espacio<br>y de todo lo que compartimos.</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-image photo-frame">
+          <img src="fotos/nuestra-historia.jpg" alt="Una fotografía especial de nuestra familia" onerror="this.remove()">
+          <div class="photo-placeholder"><span>♡</span><b>Aquí va una foto especial</b><small>fotos/nuestra-historia.jpg</small></div>
+        </div>
+        <div class="story-content">
+          <span class="round-stamp">♡<small>JUNTOS</small></span>
+          <h3>Una relación hecha de momentos que queremos guardar.</h3>
+          <p id="story-copy">En las conversaciones que se alargan, en los planes espontáneos, en las carcajadas y en esas cosas sencillas que terminan siendo inolvidables.</p>
+          <div class="story-quote-area">
+            <h4>Frases muy nuestras</h4>
+            <div class="story-quotes" id="story-quotes"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="adventures-section" id="aventuras">
+      <div class="section-wrap">
+        <div class="section-heading light-heading">
+          <div><p class="eyebrow">CAPÍTULO 02</p><h2>Nuestras <em>aventuras</em></h2></div>
+          <p class="section-aside">Pequeños álbumes para guardar<br>fotos, fechas y anécdotas.</p>
+        </div>
+        <div class="adventure-grid" id="adventure-grid"></div>
+        <p class="adventure-edit-hint">Para añadir fotos y álbumes, súbelos a <code>fotos/aventuras/</code> y completa la lista <code>aventuras</code> en <code>config.js</code>.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap plans-section" id="planes">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAPÍTULO 03</p><h2>Nuestros <em>planes</em></h2></div>
+        <p class="section-aside">Organicen sus ideas por plazo,<br>fecha y pasos para cumplirlas.</p>
+      </div>
+      <p class="plans-intro">Marquen cada plan cuando lo hayan cumplido. Las fechas y descripciones se editan en <code>config.js</code>.</p>
+      <div class="plan-horizons" id="plan-list"></div>
+      <p class="plan-progress" id="plan-progress" aria-live="polite"></p>
+    </section>
+
+    <section class="section-wrap content-section letters-section" id="cartas">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAPÍTULO 04</p><h2>Unas palabras <em>para guardar</em></h2></div>
+        <p class="section-aside">Selecciona un título para<br>abrir y leer cada carta.</p>
+      </div>
+      <div class="letter-grid" id="letter-grid"></div>
+    </section>
+
+    <section class="pending-section" id="actividades">
+      <div class="section-wrap content-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">CAPÍTULO 05</p><h2>Actividades <em>pendientes</em></h2></div>
+          <p class="section-aside">Actualicen categorías y estados en <code>config.js</code>;<br>publiquen los cambios para compartirlos.</p>
+        </div>
+        <div class="activity-summary">
+          <div class="activity-progress-bar" id="activity-progress-bar" role="progressbar" aria-label="Actividades completadas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span id="activity-progress-fill"></span>
+          </div>
+          <p class="activity-progress" id="activity-progress" aria-live="polite"></p>
+        </div>
+        <div class="activity-columns">
+          <section class="activity-column">
+            <h3>Pendientes <span id="pending-count"></span></h3>
+            <div class="activity-list" id="pending-activities"></div>
+          </section>
+          <section class="activity-column completed-column">
+            <h3>Completas <span id="completed-count"></span></h3>
+            <div class="activity-list" id="completed-activities"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section timeline-section" id="linea-tiempo">
+      <div class="section-heading">
+        <div><p class="eyebrow">CAPÍTULO 06</p><h2>Una línea de <em>tiempo</em></h2></div>
+        <p class="section-aside">Añade fecha, evento, descripción<br>y una foto para cada recuerdo.</p>
+      </div>
+      <div class="timeline" id="timeline"></div>
+      <p class="timeline-edit-hint">Edita la lista <code>lineaDeTiempo</code> en <code>config.js</code> y guarda las imágenes en <code>fotos/linea-tiempo/</code>.</p>
+    </section>
+
+    <section class="music-section" id="musica">
+      <div class="section-wrap content-section">
+        <div class="section-heading light-heading">
+          <div><p class="eyebrow">CAPÍTULO 07</p><h2>Nuestra banda <em>sonora</em></h2></div>
+          <p class="section-aside">Canciones que nos recuerdan<br>a nuestros momentos favoritos.</p>
+        </div>
+        <div class="music-grid" id="music-grid"></div>
+      </div>
+    </section>
+
+    <section class="message-section section-wrap" id="mensaje">
+      <div class="message-card"><span class="message-flower">✳</span><p class="eyebrow">ANTES DE IRTE</p><h2>Gracias por ser parte<br>de nuestra <em>historia</em>.</h2><p id="closing-message">Que nunca nos falten motivos para crear recuerdos, hacer planes y elegirnos en las pequeñas cosas.</p><div class="signature"><span id="signature">Con amor, nosotros</span> <span>♡</span></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#inicio">♡</a><p>HECHO CON AMOR, ACTUALIZADO CON ILUSIÓN.</p><a href="#inicio">VOLVER ARRIBA ↑</a><span class="footer-year" id="footer-year"></span></footer>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
